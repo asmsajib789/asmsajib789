@@ -24,7 +24,7 @@ Founder: A S M SAZIB
 ## Professional Profiles
 
 - [Official Website](https://geocraft.store/about-sazib.html)
-- [LinkedIn](https://www.linkedin.com/in/a-s-m-sazib-mia-bb5638457/)
+- [LinkedIn]([LinkedIn](https://www.linkedin.com/in/a-s-m-sazib-bb5638457/))
 - [GitHub](https://github.com/asmsajib789)
 
 ## Current Learning & Research
